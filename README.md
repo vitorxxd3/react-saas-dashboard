@@ -29,21 +29,6 @@ Dashboard SaaS moderno desenvolvido com React, TypeScript e TailwindCSS, focado 
 
 ---
 
-### 📸 Preview
-
-Adicione aqui prints do projeto:
-
-```
-/public/preview.png
-```
-
----
-
-### 🌐 Demo Online
-
-👉 https://SEU-PROJETO.vercel.app
-
----
 
 ### ⚙️ Rodando localmente
 
@@ -88,20 +73,6 @@ Modern SaaS dashboard built with React, TypeScript, and TailwindCSS, focused on 
 * Framer Motion
 
 ---
-
-### 📸 Preview
-
-Add project screenshots here:
-
-```
-/public/preview.png
-```
-
----
-
-### 🌐 Live Demo
-
-👉 https://SEU-PROJETO.vercel.app
 
 ---
 
