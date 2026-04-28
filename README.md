@@ -1,73 +1,126 @@
-# React + TypeScript + Vite
+# 🚀 SaaS Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 🇧🇷 Português
 
-Currently, two official plugins are available:
+Dashboard SaaS moderno desenvolvido com React, TypeScript e TailwindCSS, focado em performance, experiência do usuário e arquitetura escalável.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### ✨ Funcionalidades
 
-## React Compiler
+* 🔐 Autenticação (fake login)
+* 🔒 Rotas protegidas
+* 📊 Dashboard com gráficos (Recharts)
+* 📡 Consumo de API (dados simulados)
+* ⚙️ Página de configurações
+* 🎨 Interface moderna inspirada em produtos SaaS (ex: Stripe)
+* 🌙 Suporte a Dark Mode
+* ⚡ Animações suaves com Framer Motion
+* ⏳ Loading com Skeleton
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+### 🛠️ Tecnologias
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+* React
+* TypeScript
+* TailwindCSS
+* React Router DOM
+* Recharts
+* Framer Motion
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+---
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### 📸 Preview
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+Adicione aqui prints do projeto:
+
+```
+/public/preview.png
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### 🌐 Demo Online
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+👉 https://SEU-PROJETO.vercel.app
+
+---
+
+### ⚙️ Rodando localmente
+
+```bash
+npm install
+npm run dev
 ```
+
+---
+
+### 📌 Objetivo do Projeto
+
+Este projeto foi desenvolvido com o objetivo de simular um dashboard SaaS real, aplicando boas práticas de desenvolvimento front-end, organização de código e construção de interfaces modernas utilizadas no mercado.
+
+---
+
+## 🇺🇸 English
+
+Modern SaaS dashboard built with React, TypeScript, and TailwindCSS, focused on performance, user experience, and scalable architecture.
+
+### ✨ Features
+
+* 🔐 Authentication (fake login)
+* 🔒 Protected routes
+* 📊 Dashboard with charts (Recharts)
+* 📡 API consumption (mock data)
+* ⚙️ Settings page
+* 🎨 Modern UI inspired by SaaS products (e.g. Stripe)
+* 🌙 Dark mode support
+* ⚡ Smooth animations with Framer Motion
+* ⏳ Skeleton loading states
+
+---
+
+### 🛠️ Tech Stack
+
+* React
+* TypeScript
+* TailwindCSS
+* React Router DOM
+* Recharts
+* Framer Motion
+
+---
+
+### 📸 Preview
+
+Add project screenshots here:
+
+```
+/public/preview.png
+```
+
+---
+
+### 🌐 Live Demo
+
+👉 https://SEU-PROJETO.vercel.app
+
+---
+
+### ⚙️ Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+---
+
+### 📌 Project Purpose
+
+This project was created to simulate a real-world SaaS dashboard, applying front-end best practices, clean architecture, and modern UI design patterns commonly used in the industry.
+
+---
+
+## 👨‍💻 Author
+
+Vitor Fernandes
+Frontend Developer
