@@ -4,6 +4,8 @@
 
 Dashboard SaaS moderno desenvolvido com React, TypeScript e TailwindCSS, focado em performance, experiência do usuário e arquitetura escalável.
 
+Link para acesso: https://react-saas-dashboard-six.vercel.app/
+
 ### ✨ Funcionalidades
 
 * 🔐 Autenticação (fake login)
